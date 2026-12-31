@@ -1,0 +1,8 @@
+{
+  "name": "caloriely",
+  "private": true,
+  "description": "Photograph your food. See the calories, and what they do to your body.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
