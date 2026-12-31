@@ -7,7 +7,7 @@
 ![Android 8+](https://img.shields.io/badge/Android-8%2B-1f6f4a?style=flat-square&logo=android&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-no%20framework-121311?style=flat-square&logo=javascript&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-1f6f4a?style=flat-square)
-![Release](https://img.shields.io/badge/release-1%20of%2017-c98200?style=flat-square)
+![Release](https://img.shields.io/badge/release-2%20of%2017-c98200?style=flat-square)
 
 <img src="docs/images/setup-and-photo.png" alt="Setup, camera and photo result screens" width="100%">
 
@@ -31,7 +31,7 @@ Caloriely is an Android app for people who want to know what a meal means for th
 The app is built, and I am publishing it here in pieces, one a day. Each piece works and is tested by itself.
 
 - [x] Daily calorie target
-- [ ] Look and setup
+- [x] Look and setup
 - [ ] Food list
 - [ ] Food diary
 - [ ] Conditions and allergies
@@ -55,6 +55,7 @@ You need [Node.js](https://nodejs.org) 22 or newer. There is nothing to install.
 ```sh
 git clone https://github.com/Aarav0Maz/Caloriely.git
 cd Caloriely
+npm start      # opens the app at http://localhost:8123
 npm test       # runs the tests
 ```
 
@@ -63,6 +64,8 @@ npm test       # runs the tests
 | Folder | What is in it |
 | --- | --- |
 | `app/logic` | The maths: targets, food data and health rules. No screen code, so it runs in tests. |
+| `app/ui` | The dial, buttons, sheets and tab bar that every screen shares. |
+| `app/screens` | One file for each feature. |
 | `test` | Tests for the logic. |
 
 ## Please note
