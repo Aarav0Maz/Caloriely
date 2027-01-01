@@ -7,7 +7,7 @@
 ![Android 8+](https://img.shields.io/badge/Android-8%2B-1f6f4a?style=flat-square&logo=android&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-no%20framework-121311?style=flat-square&logo=javascript&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-1f6f4a?style=flat-square)
-![Release](https://img.shields.io/badge/release-2%20of%2017-c98200?style=flat-square)
+![Release](https://img.shields.io/badge/release-3%20of%2017-c98200?style=flat-square)
 
 <img src="docs/images/setup-and-photo.png" alt="Setup, camera and photo result screens" width="100%">
 
@@ -32,7 +32,7 @@ The app is built, and I am publishing it here in pieces, one a day. Each piece w
 
 - [x] Daily calorie target
 - [x] Look and setup
-- [ ] Food list
+- [x] Food list
 - [ ] Food diary
 - [ ] Conditions and allergies
 - [ ] Camera
